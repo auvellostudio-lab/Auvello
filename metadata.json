@@ -1,0 +1,6 @@
+{
+  "name": "Auvello",
+  "description": "Minimalist, high-converting web design studio helping Indian local businesses get more customers online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
